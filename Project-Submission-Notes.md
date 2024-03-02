@@ -1,5 +1,4 @@
-Project Name. - Pepe-roni
-
+Project Name. - Price Pilot
 
 
 Tag Line.  - Unlock Fair Pricing: Navigate Your Purchases with Confidence Using Our Universal Transparency Tool
